@@ -42,6 +42,18 @@ const ARTICLES = [
       'What keywords are, where to mine them from a posting, how to place them naturally in your summary, skills, and bullets, and why stuffing hurts.',
   },
   {
+    href: '/blog/how-to-write-a-resume-with-no-work-experience',
+    title: 'How to Write a Resume When You Have No Work Experience',
+    description:
+      'No job history does not mean no resume. Build one from school, training, volunteering, and everyday work, without inventing anything.',
+  },
+  {
+    href: '/blog/how-to-write-a-cover-letter',
+    title: 'How to Write a Cover Letter That Gets Read',
+    description:
+      'Connect your real experience to this role in a few short paragraphs. The structure that works, and what to leave out.',
+  },
+  {
     href: '/blog/are-ai-resume-builders-worth-it',
     title: 'Are AI Resume Builders Worth It? An Honest Look at What They Can and Cannot Do',
     description:
