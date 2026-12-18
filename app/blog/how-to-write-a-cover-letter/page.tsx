@@ -79,7 +79,7 @@ export default function CoverLetterArticlePage() {
           </P>
           <P>
             Skip the formal throat clearing. To whom it may concern and I am writing to express my
-            interest waste the most valuable lines on the page. If you know the hiring manager name,
+            interest waste the most valuable lines on the page. If you know the hiring manager's name,
             use it. If you do not, start with the role itself.
           </P>
 

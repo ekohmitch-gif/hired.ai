@@ -4,7 +4,7 @@ import SubscribeForm from '../SubscribeForm';
 
 const ARTICLE_TITLE = 'How to Write a Resume When You Have No Work Experience';
 const ARTICLE_DESCRIPTION =
-  'No job history does not mean no resume. Build one from school, training, volunteering, and everyday work, without inventing anything.';
+  'Writing a resume with no work experience? Build one from school, training, volunteering, and everyday work, without inventing anything.';
 const ARTICLE_URL =
   'https://www.enhancerez.com/blog/how-to-write-a-resume-with-no-work-experience';
 
@@ -95,7 +95,7 @@ export default function NoWorkExperienceArticlePage() {
           <P>
             Say what you did, who it helped, and what happened next. Organized a food drive at
             school that collected donations for 40 families tells a reader far more than
-            Volunteering. Built a small website for a family member shop and kept the opening hours
+            Volunteering. Built a small website for a family shop and kept the opening hours
             and menu up to date is a real result, even though nobody paid for it. Keep every line
             true. If you do not know a number, leave it out. A plain true sentence beats a precise
             sounding invented one every time.
@@ -131,7 +131,7 @@ export default function NoWorkExperienceArticlePage() {
             A short summary at the top helps, kept to two or three sentences. Say what you are
             looking for and what you bring. A new graduate might write that they recently finished a
             computer science degree and are looking for a first support role, with hands on practice
-            from coursework and a part time campus job. That is enough. It sets the direction, and
+            from coursework and a volunteer practice. That is enough. It sets the direction, and
             the rest of the page fills it in.
           </P>
 
